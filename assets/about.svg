@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="442" viewBox="0 0 760 442">
+  <rect x="5" y="5" width="750" height="432" rx="10" fill="none" stroke="#626a72" stroke-width="2"/>
+  <text x="31" y="54" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="normal" letter-spacing="0" fill="#edf0f0">[ 01 ] ABOUT</text>
+  <path d="M31,73 L725,73" stroke="#626a72" stroke-width="2"/>
+
+  <text x="31" y="123" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="normal" letter-spacing="0" fill="#edf0f0">USER      : panicatboot</text>
+  <text x="31" y="163" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="normal" letter-spacing="0" fill="#edf0f0">ROLE      : Just a Chill Guy</text>
+  <text x="31" y="203" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="normal" letter-spacing="0" fill="#edf0f0">INTERESTS : Automation / Open Source</text>
+  <text x="31" y="243" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="normal" letter-spacing="0" fill="#edf0f0">MINDSET   : Learn / Build / Improve</text>
+
+  <text x="31" y="408" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="normal" letter-spacing="0" fill="#6e7781">BUILDING · BREAKING · LEARNING</text>
+</svg>
