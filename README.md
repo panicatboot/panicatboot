@@ -1,4 +1,5 @@
 <div align="center">
+If you can't see this page properly, you're not the intended audience. 
 
 <img src="./assets/header.svg" alt="PANICATBOOT / SYSTEM PROFILE" width="100%" />
 
